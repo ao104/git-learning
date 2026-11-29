@@ -1,0 +1,9 @@
+fun main() {
+    println(isMoreTimeSpentToday(timeSpentToday = 300, timeSpentYesterday = 250)) // true
+    println(isMoreTimeSpentToday(timeSpentToday = 300, timeSpentYesterday = 300)) // false
+    println(isMoreTimeSpentToday(timeSpentToday = 200, timeSpentYesterday = 220)) // false
+}
+
+fun isMoreTimeSpentToday(timeSpentToday: Int, timeSpentYesterday: Int): Boolean {
+    return timeSpentToday > timeSpentYesterday
+}
